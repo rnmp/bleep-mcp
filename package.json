@@ -1,0 +1,20 @@
+{
+  "name": "bleep-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for the Bleep note-taking app",
+  "type": "module",
+  "main": "bleep-mcp.mjs",
+  "bin": {
+    "bleep-mcp": "./bleep-mcp.mjs"
+  },
+  "files": [
+    "bleep-mcp.mjs"
+  ],
+  "scripts": {
+    "start": "node bleep-mcp.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "zod": "^3.25.0"
+  }
+}
